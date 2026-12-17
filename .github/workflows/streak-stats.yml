@@ -26,7 +26,7 @@ jobs:
         with:
           options: user=isairey&theme=default&disable_animations=true
           path: profile/streak.svg
-          token: ${{ secrets.STREAK_STATS_TOKEN }}
+          token: ${{ secrets.STREAK_STATS }}
 
       - name: Commit and push changes
         run: |
