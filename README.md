@@ -409,7 +409,7 @@ Aplicación desarrollada para dispositivos móviles enfocada en el monitoreo y a
 
 
 <p align="center">
-  <img src="./profile/streak.svg" alt="GitHub Streak Stats" />
+  <img src="./profile/streak.svg" alt="GitHub Streak Stats"/>
 </p>
 
 <p align="center">
